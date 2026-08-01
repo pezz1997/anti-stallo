@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ecosistema Anti-Stallo — Pezz Marketing Solutions</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="+30.000 € al mese entro 4 mesi per la tua agenzia immobiliare. Altrimenti continuo a lavorare gratis. Tre agenzie alla volta.">
+<style>
+:root{
+  --bg:#0A0A0B;
+  --bg-2:#111113;
+  --surface:#16161A;
+  --line:#26262C;
+  --txt:#F4F2EF;
+  --txt-2:#B5B2AC;
+  --txt-3:#7C7973;
+  --gold:#E3B24B;
+  --gold-2:#F5CE7A;
+  --red:#E0574F;
+  --green:#4FC08D;
+  --wrap:1120px;
+  --col:720px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg);color:var(--txt);
+  font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:17px;line-height:1.6;letter-spacing:-0.005em;
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:76px;
+}
+@media(min-width:900px){body{font-size:18px;padding-bottom:0}}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+.col{max-width:var(--col);margin:0 auto}
+section{padding:56px 0;border-top:1px solid var(--line)}
+@media(min-width:900px){section{padding:88px 0}}
+section.nb{border-top:0}
+
+h1,h2,h3{line-height:1.12;letter-spacing:-0.03em;font-weight:800}
+h1{font-size:clamp(31px,7.4vw,58px)}
+h2{font-size:clamp(26px,5.4vw,42px)}
+h3{font-size:clamp(19px,3.4vw,24px);letter-spacing:-0.02em}
+p{margin:0 0 14px}
+strong{color:#fff;font-weight:700}
+em{color:var(--gold-2);font-style:normal}
+
+.eyebrow{
+  font-size:13px;line-height:1.45;color:var(--txt-3);
+  text-transform:uppercase;letter-spacing:.09em;font-weight:600;margin-bottom:20px
+}
+.lede{font-size:clamp(19px,3.6vw,23px);color:var(--txt);font-weight:600;line-height:1.4;margin:22px 0 20px}
+.muted{color:var(--txt-2)}
+.small{font-size:15px;color:var(--txt-3);line-height:1.55}
+.hr{height:1px;background:var(--line);margin:34px 0;border:0}
+
+/* barra alta */
+.topbar{
+  border-bottom:1px solid var(--line);background:rgba(10,10,11,.92);
+  backdrop-filter:blur(8px);position:sticky;top:0;z-index:40
+}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px}
+.brand{font-weight:800;letter-spacing:-.02em;font-size:15px}
+.brand span{color:var(--gold)}
+.topbar .tag{display:none;font-size:13px;color:var(--txt-3)}
+.topbar a.wa{font-size:13px;color:var(--txt-2);text-decoration:none;border:1px solid var(--line);
+  padding:7px 13px;border-radius:99px;white-space:nowrap}
+.topbar a.wa:hover{color:var(--txt);border-color:#3a3a44}
+@media(min-width:760px){.topbar .tag{display:block}}
+
+/* CTA */
+.cta{
+  display:inline-block;background:var(--gold);color:#161005;text-decoration:none;
+  font-weight:800;font-size:clamp(15px,2.6vw,17px);letter-spacing:-.01em;
+  padding:19px 28px;border-radius:10px;text-align:center;width:100%;
+  box-shadow:0 8px 30px rgba(227,178,75,.16);border:0;cursor:pointer;line-height:1.25
+}
+.cta:hover{background:var(--gold-2)}
+@media(min-width:560px){.cta{width:auto;min-width:340px}}
+.cta-note{margin-top:14px;font-size:14.5px;color:var(--txt-3);line-height:1.55}
+.cta-block{margin:32px 0 0}
+
+/* sticky mobile */
+.sticky{
+  position:fixed;left:0;right:0;bottom:0;z-index:50;padding:11px 16px calc(11px + env(safe-area-inset-bottom));
+  background:rgba(10,10,11,.95);backdrop-filter:blur(10px);border-top:1px solid var(--line)
+}
+.sticky .cta{padding:15px 20px;font-size:15.5px}
+@media(min-width:900px){.sticky{display:none}}
+
+/* hero */
+.hero{padding:44px 0 52px}
+@media(min-width:900px){.hero{padding:76px 0 84px}}
+.hero h1 em{color:var(--gold-2)}
+.hero .sub{font-size:clamp(20px,4.2vw,27px);font-weight:800;color:#fff;margin:20px 0 26px;letter-spacing:-.02em;line-height:1.25}
+.stack p{margin:0 0 11px;color:var(--txt-2)}
+.stack p.hit{color:var(--txt);font-weight:600}
+.guarantee-line{
+  margin:26px 0 0;padding:18px 20px;border-left:3px solid var(--gold);
+  background:linear-gradient(90deg,rgba(227,178,75,.09),transparent);border-radius:0 8px 8px 0
+}
+.guarantee-line p{margin:0;color:var(--txt)}
+
+/* barra credibilità */
+.creds{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:26px 0}
+.creds .grid{display:grid;grid-template-columns:1fr;gap:16px;text-align:center}
+@media(min-width:700px){.creds .grid{grid-template-columns:repeat(3,1fr);gap:24px}}
+.creds .n{font-size:23px;font-weight:800;color:var(--gold);letter-spacing:-.02em;display:block}
+.creds .l{font-size:14px;color:var(--txt-3);line-height:1.4;margin-top:3px;display:block}
+
+/* video */
+.video{
+  margin:30px 0 0;aspect-ratio:16/9;border:1px solid var(--line);border-radius:12px;
+  background:linear-gradient(160deg,#17171c,#0e0e11);display:flex;align-items:center;
+  justify-content:center;flex-direction:column;gap:12px;text-align:center;padding:20px
+}
+.video .play{width:58px;height:58px;border-radius:50%;border:2px solid var(--gold);
+  display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:19px}
+.video .t{font-size:14px;color:var(--txt-3);letter-spacing:.04em;text-transform:uppercase;font-weight:600}
+
+/* pain */
+.pains{display:grid;grid-template-columns:1fr;gap:14px;margin-top:30px}
+@media(min-width:820px){.pains{grid-template-columns:1fr 1fr;gap:16px}}
+.pain{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px 20px}
+.pain h3{color:#fff;margin-bottom:9px}
+.pain p{color:var(--txt-2);font-size:16.5px;margin:0 0 9px}
+.pain p:last-child{margin:0}
+.pain .punch{color:var(--gold-2);font-weight:600}
+
+/* tabella confronto */
+.cmp{margin-top:30px;display:grid;gap:12px}
+.cmp .row{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.cmp .rh{padding:14px 18px;font-weight:800;color:#fff;font-size:16px;border-bottom:1px solid var(--line);background:#101014}
+.cmp .cells{display:grid;grid-template-columns:1fr}
+@media(min-width:860px){.cmp .cells{grid-template-columns:1fr 1fr}}
+.cmp .c{padding:17px 18px;font-size:16px;line-height:1.55;color:var(--txt-2)}
+.cmp .c.old{border-bottom:1px solid var(--line)}
+@media(min-width:860px){.cmp .c.old{border-bottom:0;border-right:1px solid var(--line)}}
+.cmp .lab{display:block;font-size:12px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;margin-bottom:7px}
+.cmp .old .lab{color:var(--red)}
+.cmp .new .lab{color:var(--green)}
+.cmp .new{color:var(--txt)}
+
+/* fasi */
+.phases{display:grid;gap:16px;margin-top:30px}
+.phase{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px 20px}
+.phase .k{font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:9px}
+.phase h3{margin-bottom:11px}
+.phase p{color:var(--txt-2);font-size:16.5px}
+.phase p:last-child{margin-bottom:0}
+
+/* pezzi */
+.pieces{display:grid;gap:14px;margin-top:30px}
+@media(min-width:900px){.pieces{grid-template-columns:1fr 1fr;gap:16px}}
+.piece{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px 20px;position:relative}
+.piece .num{font-size:12.5px;font-weight:800;color:var(--gold);letter-spacing:.1em;margin-bottom:8px;display:block}
+.piece h3{color:#fff;margin-bottom:10px;font-size:20px}
+.piece p{color:var(--txt-2);font-size:16.5px;margin-bottom:9px}
+.piece p:last-child{margin:0}
+
+/* box calcolo */
+.calc{
+  margin:34px 0 0;background:linear-gradient(150deg,rgba(227,178,75,.11),rgba(227,178,75,.02));
+  border:1px solid rgba(227,178,75,.3);border-radius:14px;padding:28px 22px
+}
+.calc h3{color:var(--gold-2);margin-bottom:14px}
+.calc p{color:var(--txt);margin-bottom:8px;font-size:17px}
+.calc .cta{margin-top:20px}
+
+/* liste sì/no */
+.fit{display:grid;gap:16px;margin-top:30px}
+@media(min-width:860px){.fit{grid-template-columns:1fr 1fr}}
+.fit .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px 20px}
+.fit .card.yes{border-color:rgba(79,192,141,.35)}
+.fit .card.no{border-color:rgba(224,87,79,.3)}
+.fit h3{margin-bottom:15px;font-size:19px}
+.fit .yes h3{color:var(--green)}
+.fit .no h3{color:var(--red)}
+.fit ul{list-style:none;display:grid;gap:11px}
+.fit li{position:relative;padding-left:26px;color:var(--txt-2);font-size:16.5px;line-height:1.5}
+.fit li:before{position:absolute;left:0;top:0;font-weight:800}
+.fit .yes li:before{content:"✓";color:var(--green)}
+.fit .no li:before{content:"✕";color:var(--red)}
+
+/* faq */
+.faq{margin-top:26px;display:grid;gap:12px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+details[open]{border-color:#33333c}
+summary{
+  cursor:pointer;list-style:none;padding:19px 48px 19px 20px;font-weight:700;color:#fff;
+  font-size:17px;position:relative;line-height:1.4
+}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:20px;top:17px;color:var(--gold);font-size:23px;font-weight:400}
+details[open] summary:after{content:"–"}
+details .body{padding:0 20px 20px;color:var(--txt-2);font-size:16.5px}
+details .body p{margin-bottom:11px}
+details .body p:last-child{margin:0}
+
+/* bio */
+.bio-quote{
+  border-left:3px solid var(--gold);padding:4px 0 4px 20px;margin:22px 0;
+  font-size:clamp(18px,3.4vw,21px);font-weight:700;color:#fff;line-height:1.35;letter-spacing:-.02em
+}
+.qual{display:grid;gap:13px;margin-top:24px}
+.qual li{list-style:none;padding-left:22px;position:relative;color:var(--txt-2);font-size:16.5px;line-height:1.5}
+.qual li:before{content:"";position:absolute;left:0;top:11px;width:8px;height:8px;border-radius:2px;background:var(--gold)}
+.qual b{color:#fff}
+
+/* chiusura */
+.final{background:var(--bg-2);border-top:1px solid var(--line)}
+.gbox{background:var(--surface);border:1px solid rgba(227,178,75,.28);border-radius:14px;padding:28px 22px;margin-top:30px}
+.gbox h3{color:var(--gold-2);margin-bottom:14px}
+.gbox ol{margin:16px 0 0;padding-left:20px;display:grid;gap:10px}
+.gbox li{color:var(--txt-2);font-size:16.5px;line-height:1.5}
+.gbox li b{color:#fff}
+.price{text-align:center;margin:34px 0 0;padding:26px 20px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.price .big{font-size:clamp(32px,7vw,46px);font-weight:800;color:#fff;letter-spacing:-.03em;display:block;line-height:1.1}
+.price .alt{color:var(--txt-3);font-size:16px;margin-top:8px;display:block}
+.price .anchor{margin-top:18px;padding-top:18px;border-top:1px solid var(--line);color:var(--txt-3);font-size:15px;line-height:1.6}
+.ps{margin-top:30px;padding-top:26px;border-top:1px solid var(--line)}
+.ps p{color:var(--txt-2);font-size:16.5px}
+.ps b{color:var(--gold-2)}
+
+/* footer */
+footer{background:#08080A;border-top:1px solid var(--line);padding:44px 0 34px;font-size:14px;color:var(--txt-3);line-height:1.65}
+footer .fgrid{display:grid;gap:26px}
+@media(min-width:800px){footer .fgrid{grid-template-columns:1.4fr 1fr 1fr}}
+footer h4{font-size:13px;text-transform:uppercase;letter-spacing:.09em;color:var(--txt-2);margin-bottom:11px;font-weight:700}
+footer a{color:var(--txt-3);text-decoration:none;display:block;margin-bottom:6px}
+footer a:hover{color:var(--txt)}
+.disc{margin-top:30px;padding-top:24px;border-top:1px solid var(--line);font-size:12.5px;color:#5D5B57;line-height:1.6}
+.disc p{margin-bottom:9px}
+.todo{background:rgba(224,87,79,.09);border:1px dashed rgba(224,87,79,.4);border-radius:8px;padding:3px 8px;color:#F0A19B;font-size:13px;font-weight:600;display:inline-block}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="brand">Pezz Marketing <span>Solutions</span></div>
+    <div class="tag">Solo agenzie immobiliari</div>
+    <a class="wa" href="#prenota">Scrivimi su WhatsApp</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero nb">
+  <div class="wrap"><div class="col">
+    <p class="eyebrow">Per titolari di agenzia da 500.000 € di provvigioni in su, con almeno 3 agenti e il titolare in agenzia tutti i giorni</p>
+
+    <h1>+30.000 € al mese entro 4 mesi. <em>Altrimenti continuo a lavorare gratis.</em></h1>
+
+    <p class="sub">Non ti porto nominativi. Ti porto incarichi firmati.</p>
+
+    <div class="stack">
+      <p class="hit">Le richieste ti arrivano già.</p>
+      <p>Si fermano in sette punti tra il momento in cui uno ti cerca e la firma dell'incarico.</p>
+      <p>In quattro mesi entro in agenzia e li chiudo tutti e sette.</p>
+      <p>Si chiama <strong>Ecosistema Anti-Stallo</strong>. 12.000 €, quattro mesi, un interlocutore solo.</p>
+    </div>
+
+    <div class="guarantee-line">
+      <p>Se in quattro mesi non entrano <strong>120.000 € in più di provvigioni maturate</strong>, resto a lavorare gratis fino a novanta giorni in più.</p>
+    </div>
+
+    <div class="cta-block">
+      <a class="cta" href="#prenota">Prenota la call di 45 minuti →</a>
+      <p class="cta-note">
+        Tre agenzie alla volta. La call la faccio io, non un commerciale.<br>
+        E alla fine ti dico se ti prendo: qui non si compra, ci si candida.
+      </p>
+    </div>
+
+    <div class="video">
+      <div class="play">▶</div>
+      <div class="t">Video — 8 minuti</div>
+      <div class="small"><span class="todo">inserire embed VSL</span></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- CREDIBILITÀ -->
+<div class="creds">
+  <div class="wrap"><div class="grid">
+    <div><span class="n">4 anni</span><span class="l">solo mercato immobiliare, nient'altro</span></div>
+    <div><span class="n">13 agenzie</span><span class="l">clienti che pagano ogni mese</span></div>
+    <div><span class="n">3 alla volta</span><span class="l">in agenzia, di persona, non da remoto</span></div>
+  </div></div>
+</div>
+
+<!-- PROBLEMA -->
+<section class="nb" id="stallo">
+  <div class="wrap"><div class="col">
+    <h2>Le richieste ti arrivano già. Si fermano prima di diventare incarichi.</h2>
+    <p class="lede">Apri il gestionale e guarda queste sei scene. Se ne riconosci tre, il resto della pagina ti riguarda.</p>
+  </div>
+
+  <div class="pains">
+    <div class="pain">
+      <h3>Le 11:40</h3>
+      <p>La richiesta di valutazione entra mentre sei in sopralluogo. La richiamate alle 18:50 e vi sentite dire: «Guardi, ho già fissato con un'altra agenzia».</p>
+      <p class="punch">Sette ore. Non l'avete persa sul prezzo. L'avete persa sull'orario.</p>
+    </div>
+    <div class="pain">
+      <h3>Il report sul tavolo</h3>
+      <p>Sopralluogo fatto, misure prese, valutazione consegnata in mano. «Ci pensiamo e le facciamo sapere».</p>
+      <p class="punch">Ventisei giorni fa. La pratica è ancora in «in valutazione» e nessuno l'ha più aperta.</p>
+    </div>
+    <div class="pain">
+      <h3>Il «ci penso» di quaranta giorni fa</h3>
+      <p>Il consulente se lo segna: richiamare martedì. Poi entra un altro contatto, poi salta un rogito, poi è venerdì.</p>
+      <p class="punch">Trattativa aperta, mai chiusa e mai persa. Ferma.</p>
+    </div>
+    <div class="pain">
+      <h3>Il giovedì alle 15</h3>
+      <p>Non si presenta e non chiama. Il consulente aspetta venti minuti, sbuffa, passa alla pratica dopo.</p>
+      <p class="punch">Quella persona esce dal giro senza averti mai detto di no.</p>
+    </div>
+    <div class="pain">
+      <h3>L'incarico che scade tra tre settimane</h3>
+      <p>Cinque mesi sul portale, due visite. L'ultima telefonata al proprietario è di cinque mesi fa.</p>
+      <p class="punch">Non lo rinnoverà. E non perché avete lavorato male.</p>
+    </div>
+    <div class="pain">
+      <h3>Tre consulenti, tre agenzie</h3>
+      <p>Chiedi separatamente a tre dei tuoi, senza preavviso: come spieghi il 3% a chi te lo contesta sul pianerottolo.</p>
+      <p class="punch">Metti le tre risposte una accanto all'altra e conta quante agenzie hai davvero.</p>
+    </div>
+  </div>
+
+  <div class="col" style="margin-top:34px">
+    <p class="lede">In nessuna delle sei manca il contatto. <strong>Il contatto c'è già.</strong> Ha chiamato lui, ha compilato lui, ti ha fatto entrare in casa sua lui.</p>
+    <p class="muted">Quello che manca è la ripresa.</p>
+  </div></div>
+</section>
+
+<!-- PARADIGMA -->
+<section>
+  <div class="wrap"><div class="col">
+    <h2>La tua agenzia non è a secco. È intasata.</h2>
+    <div class="stack" style="margin-top:22px">
+      <p class="hit">Ed è per questo che ogni volta che hai alzato il budget non è cambiato niente.</p>
+      <p>Più acqua sopra un tubo intasato non fa passare più acqua. Fa allagare.</p>
+      <p>Le agenzie che ho visto aumentare la spesa senza toccare nient'altro, sei mesi dopo avevano speso di più e firmato uguale.</p>
+      <p>Il salto non è prendere più richieste.</p>
+      <p class="hit">È smettere di far cadere quelle che hai già in mano.</p>
+    </div>
+  </div></div>
+</section>
+
+<!-- LORO / IO -->
+<section>
+  <div class="wrap"><div class="col">
+    <h2>Le agenzie di marketing ti consegnano il nominativo. Lì finisce il loro contratto.</h2>
+    <p class="lede">Chi lo chiama, in quanto tempo, con che frase, chi lo riprende se salta l'appuntamento: affar tuo.</p>
+    <p class="muted">Ed è esattamente lì che si perdono i soldi. Il pezzo che ti hanno lasciato in mano — quello tra la richiesta e la firma — è l'unico pezzo che vale una provvigione.</p>
+    <p><strong>Il nominativo non è l'incarico.</strong> È la differenza tra portarti la farina e portarti il pane.</p>
+  </div>
+
+  <div class="cmp">
+    <div class="row"><div class="rh">La richiesta appena entrata</div><div class="cells">
+      <div class="c old"><span class="lab">Come lavori oggi</span>Richiamata quando capita. Chi lo fa si decide sul momento.</div>
+      <div class="c new"><span class="lab">Con l'impianto acceso</span>Richiamata entro 15 minuti. Il turno è assegnato la settimana prima e il ritardo si vede nel registro lo stesso giorno.</div>
+    </div></div>
+    <div class="row"><div class="rh">La trattativa già aperta</div><div class="cells">
+      <div class="c old"><span class="lab">Come lavori oggi</span>Resta in «in valutazione» finché non si rifà vivo lui. Cioè mai.</div>
+      <div class="c new"><span class="lab">Con l'impianto acceso</span>Ogni pratica ha una data di ripresa e un responsabile con nome e cognome.</div>
+    </div></div>
+    <div class="row"><div class="rh">Il «ci penso»</div><div class="cells">
+      <div class="c old"><span class="lab">Come lavori oggi</span>Un post-it e la memoria del consulente.</div>
+      <div class="c new"><span class="lab">Con l'impianto acceso</span>Sequenze già scritte, una per situazione: valutazione consegnata, proposta rifiutata, silenzio da quaranta giorni.</div>
+    </div></div>
+    <div class="row"><div class="rh">L'appuntamento saltato</div><div class="cells">
+      <div class="c old"><span class="lab">Come lavori oggi</span>Si aspetta che richiami lui.</div>
+      <div class="c new"><span class="lab">Con l'impianto acceso</span>Recupero lo stesso pomeriggio, con un orario alternativo già in mano prima di comporre il numero.</div>
+    </div></div>
+    <div class="row"><div class="rh">Cosa dicono i tuoi agenti</div><div class="cells">
+      <div class="c old"><span class="lab">Come lavori oggi</span>Tre versioni diverse, imparate sul campo.</div>
+      <div class="c new"><span class="lab">Con l'impianto acceso</span>Stesso script per tutti, e tre sessioni a settimana sui casi veri. Al posto mio non mando nessuno.</div>
+    </div></div>
+    <div class="row"><div class="rh">Da dove arriva il lavoro nuovo</div><div class="cells">
+      <div class="c old"><span class="lab">Come lavori oggi</span>Nominativi comprati, col nome di un altro sopra, e nessuno che ti metta per iscritto che non li sta vendendo a due strade da te.</div>
+      <div class="c new"><span class="lab">Con l'impianto acceso</span>Campagne col nome della tua agenzia, sulla tua zona, su pagine che chiedono l'appuntamento e non la mail.</div>
+    </div></div>
+    <div class="row"><div class="rh">Come sai com'è andata</div><div class="cells">
+      <div class="c old"><span class="lab">Come lavori oggi</span>A fine mese guardi l'incassato e concludi a naso.</div>
+      <div class="c new"><span class="lab">Con l'impianto acceso</span>Sei numeri, ogni lunedì, sempre gli stessi.</div>
+    </div></div>
+  </div>
+
+  <div class="col cta-block" style="text-align:center">
+    <a class="cta" href="#prenota">Prenota la call di 45 minuti →</a>
+  </div></div>
+</section>
+
+<!-- COME SI MONTA -->
+<section>
+  <div class="wrap"><div class="col">
+    <h2>Tre fasi, date precise. Sai sempre a che punto sei.</h2>
+  </div>
+  <div class="col phases">
+    <div class="phase">
+      <div class="k">Giorni 1–3</div>
+      <h3>Si monta</h3>
+      <p>Sono in agenzia da te, tre giorni pieni.</p>
+      <p>Il primo giorno apriamo il gestionale e contiamo riga per riga le trattative aperte e ferme. Accanto a ognuna scriviamo la provvigione che vale. Quel foglio è il punto di partenza: da lì in poi ogni numero si confronta con quello.</p>
+      <p>Nei due giorni dopo si monta il resto: pagine, campagne, follow-up, script, registro.</p>
+      <p>Al terzo giorno l'impianto è acceso e ogni agente ha già fatto le prime chiamate con me seduto di fianco.</p>
+    </div>
+    <div class="phase">
+      <div class="k">Settimane 1–8</div>
+      <h3>Si riempie</h3>
+      <p>Si parte da un binario solo: le trattative già aperte. Ognuna torna in mano a un consulente con un motivo vero per richiamare, una frase precisa e una data scritta nel gestionale. Chi la data non la rispetta si vede nel registro del lunedì, con nome e cognome.</p>
+      <p>Le campagne si montano nei primi tre giorni ma partono dopo, a primo giro chiuso. <strong>Prima si libera il tubo, poi si apre l'acqua.</strong></p>
+      <p>Poi entra il secondo binario: le richieste nuove, richiamate entro quindici minuti. Lo fanno i tuoi agenti, non un software.</p>
+    </div>
+    <div class="phase">
+      <div class="k">Mesi 3–4</div>
+      <h3>Si stringe</h3>
+      <p>Adesso i numeri ci sono. Dove il numero è basso si interviene su quel punto e basta: si cambia una frase dello script, si sposta l'orario dei richiami, si spegne una campagna che porta gente che non vende.</p>
+      <p>Alla fine dei quattro mesi l'agenzia non dipende più da me perché il processo è scritto e il registro gira da solo. Non perché sono sparito.</p>
+    </div>
+  </div></div>
+</section>
+
+<!-- I SETTE PEZZI -->
+<section id="pezzi">
+  <div class="wrap"><div class="col">
+    <h2>Sette pezzi. Uno per ogni punto in cui perdi.</h2>
+  </div>
+
+  <div class="pieces">
+    <div class="piece">
+      <span class="num">PEZZO 1</span>
+      <h3>Campagne a nome della tua agenzia</h3>
+      <p>Il tuo nome, il tuo logo, le tue case, su chi vive dove lavori tu. Chi ti chiama sa già chi sei prima di parlarti: cambia la prima frase della telefonata, e la prima frase decide il resto.</p>
+      <p><strong>Pagine, account e contatti restano tuoi. Anche il giorno in cui smettiamo.</strong></p>
+    </div>
+    <div class="piece">
+      <span class="num">PEZZO 2</span>
+      <h3>Recupero delle trattative ferme</h3>
+      <p>La valutazione consegnata ventisei giorni fa. Il «ci penso» di tre settimane fa. La proposta rifiutata senza secondo giro. L'incarico che scade tra venti giorni.</p>
+      <p>È il pezzo dove il denaro è più vicino: quella gente ti ha già cercato, in casa sua ci siete già stati, il tuo nome lo conosce. Il costo per rimetterla in movimento è una telefonata fatta bene.</p>
+    </div>
+    <div class="piece">
+      <span class="num">PEZZO 3</span>
+      <h3>Pagine di acquisizione</h3>
+      <p>Tre: chi vuole sapere quanto vale casa sua, chi deve vendere in fretta, chi cerca un acquirente per un immobile fermo da mesi.</p>
+      <p>Il modulo non chiede «come possiamo aiutarti». Chiede l'indirizzo e il motivo della vendita. Chiede di più, quindi lo compila meno gente: è voluto. Il numero da guardare non è quanti ne entrano, è quanti ne tieni.</p>
+    </div>
+    <div class="piece">
+      <span class="num">PEZZO 4</span>
+      <h3>Follow-up già scritti</h3>
+      <p>Sei stati, sei sequenze: non ha risposto, ha risposto e poi è sparito, ha preso l'appuntamento, non si è presentato, ci pensa, ha firmato con un altro.</p>
+      <p>Partono da soli e sono scritti come parla un agente immobiliare, non come parla un software.</p>
+    </div>
+    <div class="piece">
+      <span class="num">PEZZO 5</span>
+      <h3>Recupero dei no-show</h3>
+      <p>Il giovedì che salta non finisce nel dimenticatoio: parte una sequenza lo stesso pomeriggio e al tuo agente arriva il promemoria per richiamarlo lui.</p>
+      <p>Nessun messaggio automatico riporta qualcuno in agenzia. Serve a far sì che entro sera qualcuno alzi il telefono.</p>
+    </div>
+    <div class="piece">
+      <span class="num">PEZZO 6</span>
+      <h3>Script e formazione, tre volte a settimana</h3>
+      <p>Stesso script per tutti: prima chiamata, sopralluogo, consegna della valutazione, «ci penso», e quando ti dicono che un'altra agenzia gliela mette a trentamila in più.</p>
+      <p>Poi la parte che quasi nessuno fa: la chiamata andata male martedì, riascoltata insieme al consulente che l'ha fatta.</p>
+    </div>
+    <div class="piece">
+      <span class="num">PEZZO 7</span>
+      <h3>Il registro del lunedì</h3>
+      <p>Sei numeri, sempre gli stessi: contatti entrati, minuti al primo richiamo, appuntamenti fissati, tenuti, incarichi, incassato.</p>
+      <p>Quando un mese va male, in dieci minuti vedi in quale dei sei punti si è fermato. E vedi anche chi.</p>
+    </div>
+  </div>
+
+  <div class="col calc">
+    <h3>Fai un conto tu, adesso.</h3>
+    <p>Quanto vale la provvigione di un incarico medio nella tua zona?</p>
+    <p>Quante trattative hai aperte in questo momento senza un prossimo passo scritto?</p>
+    <p>Moltiplica, poi togli quello che vuoi: l'ottanta per cento, il novanta.</p>
+    <p><strong>Quello che resta è la cifra che lasci ferma ogni quattro mesi.</strong></p>
+    <a class="cta" href="#prenota">Prenota la call di 45 minuti →</a>
+  </div></div>
+</section>
+
+<!-- CHI SONO -->
+<section id="chi-sono">
+  <div class="wrap"><div class="col">
+    <h2>Non vengo dal palco. Vengo dai gestionali.</h2>
+    <p class="lede">Mi chiamo Andrea Pezzuto. Da quattro anni lavoro solo su agenzie immobiliari. Nient'altro.</p>
+    <p class="muted">Ho tredici agenzie che mi pagano ogni mese. Non tredici lavori chiusi e messi in portfolio: tredici rapporti che si rinnovano.</p>
+
+    <p class="bio-quote">Se non regge, il bonifico del mese dopo non arriva. È l'unico esame che conosco.</p>
+
+    <p class="muted">Quando entro in agenzia non arrivo con una presentazione. Arrivo, mi siedo, apro il tuo gestionale e leggo le trattative aperte una per una. Ci metto mezza giornata, e da lì sappiamo di cosa stiamo parlando.</p>
+    <p class="muted">Se ti dico «incarico in scadenza», so cosa comporta per te la settimana dopo.</p>
+
+    <ul class="qual">
+      <li><b>Quattro anni sul solo mercato immobiliare.</b> Non faccio ristoranti, non faccio palestre, non faccio e-commerce.</li>
+      <li><b>La formazione ai tuoi agenti la faccio io</b>, di persona, tre volte a settimana, con i nomi dei proprietari davanti.</li>
+      <li><b>Il setup sono tre giorni pieni in agenzia</b> e li faccio io. Al posto mio non mando nessuno.</li>
+      <li><b>Lavoro dentro il tuo gestionale, non accanto.</b> Se non è scritto lì, per me non è successo.</li>
+    </ul>
+
+    <p class="muted" style="margin-top:24px">Per questo prendo <strong>tre agenzie alla volta</strong>. Un posto si libera quando un ciclo da quattro mesi si chiude. Sono ore, e le ore non si moltiplicano.</p>
+    <p class="small"><span class="todo">inserire foto vera in agenzia, col gestionale aperto — niente ritratto in studio</span></p>
+  </div></div>
+</section>
+
+<!-- PROVE -->
+<section>
+  <div class="wrap"><div class="col">
+    <h2>Perché qui non trovi trenta recensioni a cinque stelle</h2>
+    <p class="muted">Potrei riempire la pagina di stelline e frasi tipo «professionale e disponibile». Le hai già viste.</p>
+    <p class="lede">Sai quanto valgono: le scrive il fornitore, non il cliente.</p>
+    <p class="muted">I numeri di un cliente li pubblico quando ho tre cose in mano: lo screenshot del suo gestionale, il suo nome e cognome, e la sua firma sotto. Prima no.</p>
+    <p class="muted">Un fornitore che pubblica numeri inventati sul sito è esattamente quello da cui ti stai guardando le spalle.</p>
+    <p>Se vuoi una prova adesso, te la do in un modo più scomodo per me e più utile per te.</p>
+    <p class="bio-quote">In call ti do due nomi di titolari con cui lavoro e li chiami tu.</p>
+    <p class="muted">Non una registrazione, non un virgolettato: il loro numero. Chiedi quello che vuoi, io non sono in linea.</p>
+  </div></div>
+</section>
+
+<!-- A CHI È RIVOLTO -->
+<section id="a-chi">
+  <div class="wrap"><div class="col">
+    <h2>A chi è rivolto</h2>
+  </div>
+  <div class="col fit">
+    <div class="card yes">
+      <h3>Ti prendo se</h3>
+      <ul>
+        <li>Fatturi almeno 500.000 € di provvigioni</li>
+        <li>Hai almeno tre agenti</li>
+        <li>Hai un gestionale con dentro le trattative aperte e le valutazioni fatte, e in questo momento almeno una ventina di pratiche in piedi senza un prossimo passo scritto</li>
+        <li>Sei in agenzia tutti i giorni e la riunione del lunedì la fai tu</li>
+        <li>Sei disposto a rispettare le cinque condizioni della garanzia</li>
+      </ul>
+    </div>
+    <div class="card no">
+      <h3>Non ti prendo se</h3>
+      <ul>
+        <li>Cerchi nominativi da comprare — ne vendono ovunque e costano meno di me</li>
+        <li>Vuoi delegare e non farti vedere alle sessioni</li>
+        <li>I tuoi agenti non possono usare lo stesso script per sessanta giorni</li>
+        <li>Ti servono risultati in tre settimane</li>
+        <li>Vuoi che tutto resti com'è, ma con più incarichi. Quello non esiste: se esistesse, l'avresti già</li>
+      </ul>
+    </div>
+  </div></div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap"><div class="col">
+    <h2>Le sei cose che mi chiedono sempre</h2>
+    <div class="faq">
+      <details>
+        <summary>«Ho già pagato un'agenzia di marketing e mi ha deluso.»</summary>
+        <div class="body">
+          <p>Perché quasi tutti fanno un lavoro diverso dal mio e lo chiamano con lo stesso nome. Loro ti consegnano il nominativo e il contratto è rispettato.</p>
+          <p>Io lavoro da lì in poi, e alla fine dei quattro mesi c'è un numero scritto prima. Non credo che la tua agenzia di prima te l'avesse messo per iscritto.</p>
+        </div>
+      </details>
+      <details>
+        <summary>«Non ho tempo.»</summary>
+        <div class="body">
+          <p>Lo so, ed è il motivo per cui sei intasato.</p>
+          <p>Il tuo tempo lo tocco in tre punti: tre giorni di setup una volta sola, le sessioni con gli agenti che faccio io, e un'ora il lunedì mattina sui sei numeri.</p>
+          <p>Alle sessioni delle prime due settimane ci sei anche tu, e non è trattabile: i tuoi agenti devono vedere che il metodo è tuo, non del consulente di passaggio.</p>
+          <p><strong>Non ti aggiungo ore. Ti cambio l'ordine in cui le usi.</strong></p>
+        </div>
+      </details>
+      <details>
+        <summary>«Ho già i portali.»</summary>
+        <div class="body">
+          <p>Infatti il problema non è che non arriva nessuno. È cosa succede dopo. In ogni agenzia in cui entro, la richiesta che arriva dai portali non è mai solo tua, e chi chiama per primo parte avanti.</p>
+          <p>E la valutazione che hai consegnato ventisei giorni fa dai portali non torna. I portali portano richieste. Io porto incarichi.</p>
+        </div>
+      </details>
+      <details>
+        <summary>«Dodicimila euro sono tanti.»</summary>
+        <div class="body">
+          <p>Sono tanti se li conti da soli. Gli stessi pezzi comprati da tre fornitori diversi superano i 24.000 su quattro mesi, e nessuno dei tre risponde di quello che fa l'altro.</p>
+          <p>Poi c'è l'altro conto, quello che nessuno ti fa fare: quanto valgono le provvigioni ferme adesso nel tuo pipeline. Quello fallo tu, i numeri ce li hai davanti.</p>
+        </div>
+      </details>
+      <details>
+        <summary>«E se non funziona mi ridai i soldi?»</summary>
+        <div class="body">
+          <p><strong>No. Ti ridò il lavoro.</strong> Resto in agenzia fino a novanta giorni in più senza fatturarti niente, finché il numero non c'è.</p>
+          <p>Un rimborso mi fa uscire dalla tua agenzia con un bonifico e la questione chiusa. Questa garanzia mi obbliga a restarci dentro.</p>
+          <p>Se ti serve la formula rimborso, non sono io il fornitore giusto.</p>
+        </div>
+      </details>
+      <details>
+        <summary>«I miei agenti non collaborano.»</summary>
+        <div class="body">
+          <p>Lo vedo in quasi tutte le agenzie appena si superano i tre agenti, e non è colpa loro. Un agente segue il metodo se il metodo gli fa guadagnare di più, e se glielo mostri su un caso suo invece che in teoria.</p>
+          <p>Per questo la formazione non è un video: sono io, tre volte a settimana, sulle trattative vere di quella settimana.</p>
+        </div>
+      </details>
+    </div>
+  </div></div>
+</section>
+
+<!-- CHIUSURA -->
+<section class="final" id="prenota">
+  <div class="wrap"><div class="col">
+    <h2>Quattro mesi. Un numero scritto prima. E io in agenzia.</h2>
+
+    <div class="gbox">
+      <h3>La garanzia</h3>
+      <p><strong>Se in quattro mesi non entrano 120.000 € in più di provvigioni maturate, resto a lavorare gratis fino a novanta giorni in più.</strong></p>
+      <p class="muted">Provvigione maturata vuol dire rogiti chiusi più compromessi firmati nei quattro mesi. Si confronta con gli stessi quattro mesi dell'anno prima: stessa agenzia, stessa zona, stessi mesi. È scritto così anche in contratto, e in call te lo faccio leggere prima di firmare.</p>
+      <p style="margin-top:16px"><strong>Vale a cinque condizioni, e sono tutte tue.</strong></p>
+      <ol>
+        <li><b>Ogni contatto richiamato entro quindici minuti</b> negli orari di apertura.</li>
+        <li><b>I tuoi agenti presenti ad almeno l'ottanta per cento delle sessioni.</b></li>
+        <li><b>Ogni chiamata e ogni esito scritti nel gestionale lo stesso giorno.</b></li>
+        <li><b>Script invariati per sessanta giorni.</b> Poi li cambiamo insieme, sui numeri.</li>
+        <li><b>Attività minime settimanali rispettate per trenta giorni di fila.</b> <span class="todo">definire i 3 numeri</span></li>
+      </ol>
+      <p class="muted" style="margin-top:16px">Non te le chiedo per avere una via d'uscita. Te le chiedo perché senza quelle non c'è niente da misurare, e senza misura non posso garantirti niente.</p>
+      <p><strong>E se una condizione salta, te lo dico il lunedì stesso.</strong> Non alla fine dei quattro mesi con la garanzia in mano.</p>
+    </div>
+
+    <div class="price">
+      <span class="big">12.000 €</span>
+      <span class="alt">per quattro mesi, anticipati — oppure 13.200 € in quattro rate</span>
+      <div class="anchor">
+        Dentro c'è tutto il mio lavoro. Fuori c'è solo il budget che paghi direttamente a Meta: resta tuo, lo decidi tu, non passa dalle mie mani.<br><br>
+        Gli stessi pezzi comprati da tre fornitori diversi superano i <strong>24.000 €</strong> su quattro mesi, e nessuno dei tre risponde di quello che fa l'altro.
+        <span class="todo">scomporre nei 3 costi reali</span>
+      </div>
+    </div>
+
+    <div class="cta-block" style="text-align:center">
+      <a class="cta" href="#">Prenota la call di 45 minuti →</a>
+      <p class="cta-note">
+        Quarantacinque minuti, io e te, con il tuo gestionale davanti. Apriamo il pipeline e guardiamo quante trattative sono ferme e da quanti giorni.<br><br>
+        Alla fine ti dico se andiamo avanti. La risposta definitiva ce l'hai entro quarantotto ore, in un senso o nell'altro.<br><br>
+        <strong style="color:var(--gold-2)">Non si compra: ci si candida.</strong> Tre agenzie alla volta.
+      </p>
+    </div>
+
+    <div class="ps">
+      <p><b>P.S.</b> — Mentre leggi questa riga, nel tuo gestionale c'è una valutazione consegnata settimane fa e mai richiusa. C'è un «ci penso» che nessuno ha ripreso. C'è un incarico che scade e nessuno ha chiamato. Ogni settimana che passa, una di quelle si chiude con l'agenzia della porta accanto. Non torna indietro, e non la vedi nemmeno passare.</p>
+      <p><b>P.P.S.</b> — Se stai pensando «ci ho già provato»: è il motivo per cui questa pagina esiste. Loro ti hanno consegnato il nominativo. Il nominativo non è l'incarico.</p>
+    </div>
+  </div></div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="brand" style="margin-bottom:10px">Ecosistema Anti-Stallo</div>
+        Installiamo il processo che porta la richiesta già arrivata fino alla firma dell'incarico.<br>
+        Solo agenzie immobiliari. Tre agenzie alla volta.
+      </div>
+      <div>
+        <h4>Vai a</h4>
+        <a href="#stallo">I sette punti di stallo</a>
+        <a href="#pezzi">Cosa entra in agenzia</a>
+        <a href="#chi-sono">Chi sono</a>
+        <a href="#a-chi">A chi è rivolto</a>
+        <a href="#prenota">Prenota la call</a>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <a href="#">WhatsApp</a>
+        <a href="#">Email</a>
+        <div style="margin-top:14px">
+          Pezz Marketing Solutions di Andrea Pezzuto<br>
+          <span class="todo">sede · P.IVA · C.F. · REA</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="disc">
+      <p><span class="todo">Privacy Policy · Cookie Policy · Termini e condizioni — obbligatorie prima del traffico a pagamento</span></p>
+      <p>Questa pagina non fa parte del sito Facebook o Meta Platforms Inc. e non è approvata o sponsorizzata da Meta. Pezz Marketing Solutions non è affiliata né approvata da RE/MAX Italia o da alcun network in franchising. Non svolge attività di mediazione immobiliare: fornisce servizi di consulenza, formazione e implementazione di processi commerciali e di marketing.</p>
+      <p>Il numero indicato — 120.000 € in più in quattro mesi — è l'obiettivo su cui accetto di essere misurato e su cui vale la garanzia scritta, alle cinque condizioni riportate in pagina e con il metodo di calcolo definito in contratto: provvigioni maturate su rogiti chiusi e compromessi firmati nei quattro mesi, confrontate con gli stessi quattro mesi dell'anno precedente. Non è un rendimento garantito: i risultati dipendono dal mercato, dalla zona, dalla squadra e dall'effettiva applicazione del metodo. Il budget pubblicitario non è compreso nel corrispettivo.</p>
+      <p>© 2026 Andrea Pezzuto — Pezz Marketing Solutions. Tutti i diritti riservati.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a class="cta" href="#prenota">Prenota la call di 45 minuti →</a>
+</div>
+
+</body>
+</html>
